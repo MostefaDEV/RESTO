@@ -23,6 +23,12 @@ A PHP and MySQL website for a hotel restaurant. Visitors can book rooms and the 
 
 Never commit your real passwords to GitHub. Keep them only in `config.php` on the server, or in environment variables if your host supports them.
 
+## Put it online with Docker (Render)
+
+The `Dockerfile` runs the website and its database together in one container, and loads `database.sql` every time it starts. On Render, create a **Web Service** from this repository with the **Docker** runtime. No other settings are needed.
+
+On Render's free plan, the site sleeps after 15 minutes without visitors and takes about a minute to wake up. Every restart or new deploy also resets the database to the contents of `database.sql`, so this setup is for demos, not real customers.
+
 ## Settings (`config.php`)
 
 | Setting | Used for |

@@ -1,0 +1,8 @@
+# Keep MariaDB small so it fits in 512 MB next to Apache
+[mysqld]
+bind-address = 127.0.0.1
+innodb_buffer_pool_size = 32M
+innodb_log_buffer_size = 4M
+key_buffer_size = 4M
+max_connections = 30
+performance_schema = OFF
