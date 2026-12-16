@@ -116,7 +116,7 @@
           $rtype=$_POST['type'];
           $price=$_POST['price'];
          
-          $qry="INSERT INTO `nonac`(`id`, `roomno`, `roomtype`, `price`) VALUES ('','$rno','$rtype','$price')";
+          $qry="INSERT INTO `nonac`(`id`, `roomno`, `roomtype`, `price`) VALUES (NULL,'$rno','$rtype','$price')";
           $run=mysqli_query($sql,$qry);
           if($run==true)
           {
